@@ -1,0 +1,31 @@
+[project]
+name = "superlog-photon-runtime"
+version = "1.0.0"
+description = "Superlog Photon 1.0: open-weights log anomaly detection on one CPU core"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "huggingface_hub>=0.23",
+    "numpy>=1.26",
+    "scikit-learn>=1.4",
+    "safetensors>=0.4",
+    "torch>=2.2",
+    "transformers>=4.40",
+]
+
+[project.optional-dependencies]
+reproduction = ["pandas>=2.0", "pyarrow>=14"]
+dev = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://github.com/superloglabs/photon"
+Weights = "https://huggingface.co/superloglabs/photon-1.0"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["photon_runtime"]
+artifacts = ["photon_runtime/_fastmask.c"]

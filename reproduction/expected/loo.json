@@ -1,0 +1,30 @@
+{
+  "bgl": {
+    "f1": 0.975093,
+    "recall": 0.957934,
+    "win_fdr": 0.007123,
+    "calls": 74,
+    "benign_calls": 35
+  },
+  "liberty": {
+    "f1": 0.995716,
+    "recall": 0.991665,
+    "win_fdr": 0.000199,
+    "calls": 19,
+    "benign_calls": 13
+  },
+  "spirit": {
+    "f1": 0.991214,
+    "recall": 0.983327,
+    "win_fdr": 0.000772,
+    "calls": 20,
+    "benign_calls": 16
+  },
+  "thunderbird": {
+    "f1": 0.995634,
+    "recall": 0.992264,
+    "win_fdr": 0.000974,
+    "calls": 39,
+    "benign_calls": 38
+  }
+}

@@ -1,0 +1,57 @@
+Superlog Photon 1.0
+Copyright 2026 Superlog
+
+This release contains or is derived from the following third-party materials.
+
+1. BAAI/bge-small-en-v1.5 (revision 5c38ec7c405ec4b44b94cc5a9bb96e735b38267a)
+   https://huggingface.co/BAAI/bge-small-en-v1.5
+   The Photon encoder (encoder/) is a fine-tune of this model; embeddings and layers 0-5 are unchanged.
+   reference_upper.safetensors contains its unmodified layers 6-11.
+   adapter/source_fault_anchors.safetensors contains embeddings computed with it.
+   License: MIT
+
+   MIT License
+
+   Copyright (c) 2022 staoxiao
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+2. WordPiece vocabulary (encoder/vocab.txt, encoder/tokenizer.json)
+   Identical to the google-bert/bert-base-uncased vocabulary.
+   https://github.com/google-research/bert
+   License: Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+
+3. Training targets generated with Qwen/Qwen3-8B
+   https://huggingface.co/Qwen/Qwen3-8B
+   License: Apache License 2.0. Copyright 2024 Alibaba Cloud.
+   Qwen3-8B weights are not included in this release.
+
+4. Log data
+   The model was trained on masked message templates and line labels from the BGL, Liberty, Spirit and
+   Thunderbird logs collected by Oliner and Stearley ("What Supercomputers Say", DSN 2007), distributed via
+   the USENIX Computer Failure Data Repository and LogHub (https://github.com/logpai/loghub; Zhu et al.,
+   "Loghub: A Large Collection of System Log Datasets for AI-driven Log Analytics", ISSRE 2023).
+   No log lines or log templates are included in this release. adapter/source_fault_anchors.safetensors
+   holds numeric features (embeddings and hashed n-gram vectors) computed from 139 masked fault templates.
+
+5. LogLLM masking rules
+   https://github.com/guanwei49/LogLLM
+   The masking regular expressions in photon_runtime/_fastmask.c follow LogLLM's customDataset.py.
+   License: MIT. Copyright (c) 2025 guanwei. The MIT permission notice and disclaimer reproduced in
+   section 1 apply to this copyright holder as well.
