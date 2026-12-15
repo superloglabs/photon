@@ -1,0 +1,1827 @@
+{
+  "model": "22m",
+  "forecast": {
+    "context": 1024,
+    "horizon": 32
+  },
+  "timing": {
+    "bgl": {
+      "n_windows": 47479,
+      "n_forecast_calls": 1483,
+      "n_series_forecast": 17826,
+      "model_seconds": 15.892772436141968,
+      "wall_seconds": 16.81761622428894,
+      "ms_per_100_lines": 0.33473266994127865
+    },
+    "liberty": {
+      "n_windows": 100000,
+      "n_forecast_calls": 3124,
+      "n_series_forecast": 106660,
+      "model_seconds": 48.92532706260681,
+      "wall_seconds": 51.15806579589844,
+      "ms_per_100_lines": 0.4892532706260681
+    },
+    "spirit": {
+      "n_windows": 50000,
+      "n_forecast_calls": 1562,
+      "n_series_forecast": 104365,
+      "model_seconds": 35.12209343910217,
+      "wall_seconds": 36.32262682914734,
+      "ms_per_100_lines": 0.7024418687820435
+    },
+    "thunderbird": {
+      "n_windows": 100000,
+      "n_forecast_calls": 3127,
+      "n_series_forecast": 492987,
+      "model_seconds": 138.71862125396729,
+      "wall_seconds": 141.46236896514893,
+      "ms_per_100_lines": 1.3871862125396728
+    }
+  },
+  "window_ap": {
+    "bgl": 0.1387748836198294,
+    "liberty": 0.5760974298533865,
+    "spirit": 0.40962361899133626,
+    "thunderbird": 0.3065367682653607
+  },
+  "best_by_mean_f1": {
+    "toto_alone": {
+      "tau": 0.0,
+      "mean_f1": 0.4850101380150622,
+      "mean_recall": 0.6931746612088562,
+      "mean_win_fdr": 0.6014288645950511,
+      "total_calls": 6011,
+      "total_fp_calls": 5872,
+      "per_system_f1": {
+        "bgl": 0.219,
+        "liberty": 0.592,
+        "spirit": 0.5804,
+        "thunderbird": 0.5486
+      }
+    },
+    "toto_cache": {
+      "tau": 5.0,
+      "mean_f1": 0.9832142395991754,
+      "mean_recall": 0.9829720396453379,
+      "mean_win_fdr": 0.016526854598108244,
+      "total_calls": 1039,
+      "total_fp_calls": 995,
+      "per_system_f1": {
+        "bgl": 0.9532,
+        "liberty": 0.9958,
+        "spirit": 0.9891,
+        "thunderbird": 0.9948
+      }
+    }
+  },
+  "loo_selected": {
+    "toto_alone": {
+      "per_target": {
+        "bgl": {
+          "tau": 0.0,
+          "f1": 0.21901668226614546,
+          "precision": 0.14886610283661403,
+          "recall": 0.4142024156601416,
+          "win_fdr": 0.8511338971633859,
+          "alerts": 13361,
+          "calls": 758,
+          "fp_calls": 678,
+          "tp_calls": 80,
+          "pat_fp_rate": 0.8944591029023746,
+          "ben_fpr": 1.0
+        },
+        "liberty": {
+          "tau": 0.0,
+          "f1": 0.5920396171329317,
+          "precision": 0.6208724769788857,
+          "recall": 0.5657658675782961,
+          "win_fdr": 0.3791275230211143,
+          "alerts": 64506,
+          "calls": 1634,
+          "fp_calls": 1609,
+          "tp_calls": 25,
+          "pat_fp_rate": 0.9847001223990208,
+          "ben_fpr": 1.0
+        },
+        "spirit": {
+          "tau": 0.0,
+          "f1": 0.5803674506052711,
+          "precision": 0.4301850810493631,
+          "recall": 0.8916535752293113,
+          "win_fdr": 0.5698149189506369,
+          "alerts": 40901,
+          "calls": 1806,
+          "fp_calls": 1782,
+          "tp_calls": 24,
+          "pat_fp_rate": 0.9867109634551495,
+          "ben_fpr": 1.0
+        },
+        "thunderbird": {
+          "tau": 0.0,
+          "f1": 0.5486168020559007,
+          "precision": 0.3943608807549328,
+          "recall": 0.9010767863676755,
+          "win_fdr": 0.6056391192450672,
+          "alerts": 87425,
+          "calls": 1813,
+          "fp_calls": 1803,
+          "tp_calls": 10,
+          "pat_fp_rate": 0.9944842801985659,
+          "ben_fpr": 1.0
+        }
+      },
+      "summary": {
+        "mean_f1": 0.4850101380150622,
+        "mean_recall": 0.6931746612088562,
+        "mean_win_fdr": 0.6014288645950511,
+        "total_calls": 6011,
+        "total_fp_calls": 5872,
+        "per_system_f1": {
+          "bgl": 0.219,
+          "liberty": 0.592,
+          "spirit": 0.5804,
+          "thunderbird": 0.5486
+        }
+      }
+    },
+    "toto_cache": {
+      "per_target": {
+        "bgl": {
+          "tau": 5.0,
+          "f1": 0.9531968240702047,
+          "precision": 0.9563941299790356,
+          "recall": 0.9500208246563931,
+          "win_fdr": 0.04360587002096436,
+          "alerts": 4770,
+          "calls": 261,
+          "fp_calls": 230,
+          "tp_calls": 31,
+          "pat_fp_rate": 0.8812260536398467,
+          "ben_fpr": 0.3392330383480826
+        },
+        "liberty": {
+          "tau": 5.0,
+          "f1": 0.9957896077612743,
+          "precision": 0.9976321460980037,
+          "recall": 0.9939538628883019,
+          "win_fdr": 0.0023678539019963704,
+          "alerts": 70528,
+          "calls": 177,
+          "fp_calls": 172,
+          "tp_calls": 5,
+          "pat_fp_rate": 0.9717514124293786,
+          "ben_fpr": 0.10689869484151647
+        },
+        "spirit": {
+          "tau": 2.0,
+          "f1": 0.9839432224291538,
+          "precision": 0.9773511324433778,
+          "recall": 0.9906248416358384,
+          "win_fdr": 0.022648867556622168,
+          "alerts": 20001,
+          "calls": 487,
+          "fp_calls": 476,
+          "tp_calls": 11,
+          "pat_fp_rate": 0.9774127310061602,
+          "ben_fpr": 0.2671156004489338
+        },
+        "thunderbird": {
+          "tau": 2.0,
+          "f1": 0.9900569653029518,
+          "precision": 0.980963620503874,
+          "recall": 0.9993204746223407,
+          "win_fdr": 0.01903637949612602,
+          "alerts": 38978,
+          "calls": 750,
+          "fp_calls": 747,
+          "tp_calls": 3,
+          "pat_fp_rate": 0.996,
+          "ben_fpr": 0.41430948419301167
+        }
+      },
+      "summary": {
+        "mean_f1": 0.9807466548908962,
+        "mean_recall": 0.9834800009507185,
+        "mean_win_fdr": 0.02191474274392723,
+        "total_calls": 1675,
+        "total_fp_calls": 1625,
+        "per_system_f1": {
+          "bgl": 0.9532,
+          "liberty": 0.9958,
+          "spirit": 0.9839,
+          "thunderbird": 0.9901
+        }
+      }
+    }
+  },
+  "sweep": {
+    "toto_alone_tau0": {
+      "mode": "toto_alone",
+      "tau": 0.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.21901668226614546,
+          "precision": 0.14886610283661403,
+          "recall": 0.4142024156601416,
+          "win_fdr": 0.8511338971633859,
+          "alerts": 13361,
+          "calls": 758,
+          "fp_calls": 678,
+          "tp_calls": 80,
+          "pat_fp_rate": 0.8944591029023746,
+          "ben_fpr": 1.0
+        },
+        "liberty": {
+          "f1": 0.5920396171329317,
+          "precision": 0.6208724769788857,
+          "recall": 0.5657658675782961,
+          "win_fdr": 0.3791275230211143,
+          "alerts": 64506,
+          "calls": 1634,
+          "fp_calls": 1609,
+          "tp_calls": 25,
+          "pat_fp_rate": 0.9847001223990208,
+          "ben_fpr": 1.0
+        },
+        "spirit": {
+          "f1": 0.5803674506052711,
+          "precision": 0.4301850810493631,
+          "recall": 0.8916535752293113,
+          "win_fdr": 0.5698149189506369,
+          "alerts": 40901,
+          "calls": 1806,
+          "fp_calls": 1782,
+          "tp_calls": 24,
+          "pat_fp_rate": 0.9867109634551495,
+          "ben_fpr": 1.0
+        },
+        "thunderbird": {
+          "f1": 0.5486168020559007,
+          "precision": 0.3943608807549328,
+          "recall": 0.9010767863676755,
+          "win_fdr": 0.6056391192450672,
+          "alerts": 87425,
+          "calls": 1813,
+          "fp_calls": 1803,
+          "tp_calls": 10,
+          "pat_fp_rate": 0.9944842801985659,
+          "ben_fpr": 1.0
+        }
+      },
+      "summary": {
+        "mean_f1": 0.4850101380150622,
+        "mean_recall": 0.6931746612088562,
+        "mean_win_fdr": 0.6014288645950511,
+        "total_calls": 6011,
+        "total_fp_calls": 5872,
+        "per_system_f1": {
+          "bgl": 0.219,
+          "liberty": 0.592,
+          "spirit": 0.5804,
+          "thunderbird": 0.5486
+        }
+      }
+    },
+    "toto_alone_tau0.5": {
+      "mode": "toto_alone",
+      "tau": 0.5,
+      "per_target": {
+        "bgl": {
+          "f1": 0.24429010284493122,
+          "precision": 0.1798073141958317,
+          "recall": 0.38088296543107036,
+          "win_fdr": 0.8201926858041683,
+          "alerts": 10172,
+          "calls": 758,
+          "fp_calls": 678,
+          "tp_calls": 80,
+          "pat_fp_rate": 0.8944591029023746,
+          "ben_fpr": 1.0
+        },
+        "liberty": {
+          "f1": 0.38269124423963136,
+          "precision": 0.5505290233618838,
+          "recall": 0.2932800293830962,
+          "win_fdr": 0.4494709766381162,
+          "alerts": 37711,
+          "calls": 1634,
+          "fp_calls": 1609,
+          "tp_calls": 25,
+          "pat_fp_rate": 0.9847001223990208,
+          "ben_fpr": 1.0
+        },
+        "spirit": {
+          "f1": 0.5182453176189397,
+          "precision": 0.43666666666666665,
+          "recall": 0.6373080626361932,
+          "win_fdr": 0.5633333333333334,
+          "alerts": 28800,
+          "calls": 1806,
+          "fp_calls": 1782,
+          "tp_calls": 24,
+          "pat_fp_rate": 0.9867109634551495,
+          "ben_fpr": 1.0
+        },
+        "thunderbird": {
+          "f1": 0.3870855683269476,
+          "precision": 0.31776625903745825,
+          "recall": 0.49508650880769434,
+          "win_fdr": 0.6822337409625417,
+          "alerts": 59613,
+          "calls": 1813,
+          "fp_calls": 1803,
+          "tp_calls": 10,
+          "pat_fp_rate": 0.9944842801985659,
+          "ben_fpr": 1.0
+        }
+      },
+      "summary": {
+        "mean_f1": 0.38307805825761243,
+        "mean_recall": 0.4516393915645135,
+        "mean_win_fdr": 0.6288076841845399,
+        "total_calls": 6011,
+        "total_fp_calls": 5872,
+        "per_system_f1": {
+          "bgl": 0.2443,
+          "liberty": 0.3827,
+          "spirit": 0.5182,
+          "thunderbird": 0.3871
+        }
+      }
+    },
+    "toto_alone_tau1": {
+      "mode": "toto_alone",
+      "tau": 1.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.2461894098100123,
+          "precision": 0.18847472624709655,
+          "recall": 0.3548521449396085,
+          "win_fdr": 0.8115252737529034,
+          "alerts": 9041,
+          "calls": 758,
+          "fp_calls": 678,
+          "tp_calls": 80,
+          "pat_fp_rate": 0.8944591029023746,
+          "ben_fpr": 1.0
+        },
+        "liberty": {
+          "f1": 0.1826796989498507,
+          "precision": 0.4152805611222445,
+          "recall": 0.117094463829126,
+          "win_fdr": 0.5847194388777555,
+          "alerts": 19960,
+          "calls": 1634,
+          "fp_calls": 1609,
+          "tp_calls": 25,
+          "pat_fp_rate": 0.9847001223990208,
+          "ben_fpr": 1.0
+        },
+        "spirit": {
+          "f1": 0.418439155530956,
+          "precision": 0.43596221441124783,
+          "recall": 0.40227030862007807,
+          "win_fdr": 0.5640377855887522,
+          "alerts": 18208,
+          "calls": 1806,
+          "fp_calls": 1782,
+          "tp_calls": 24,
+          "pat_fp_rate": 0.9867109634551495,
+          "ben_fpr": 1.0
+        },
+        "thunderbird": {
+          "f1": 0.24267299597424566,
+          "precision": 0.24351922520198963,
+          "recall": 0.24183262767236421,
+          "win_fdr": 0.7564807747980103,
+          "alerts": 37997,
+          "calls": 1813,
+          "fp_calls": 1803,
+          "tp_calls": 10,
+          "pat_fp_rate": 0.9944842801985659,
+          "ben_fpr": 1.0
+        }
+      },
+      "summary": {
+        "mean_f1": 0.2724953150662662,
+        "mean_recall": 0.2790123862652942,
+        "mean_win_fdr": 0.6791908182543553,
+        "total_calls": 6011,
+        "total_fp_calls": 5872,
+        "per_system_f1": {
+          "bgl": 0.2462,
+          "liberty": 0.1827,
+          "spirit": 0.4184,
+          "thunderbird": 0.2427
+        }
+      }
+    },
+    "toto_alone_tau2": {
+      "mode": "toto_alone",
+      "tau": 2.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.24177860120426123,
+          "precision": 0.1921000981354269,
+          "recall": 0.3261141191170346,
+          "win_fdr": 0.8078999018645731,
+          "alerts": 8152,
+          "calls": 460,
+          "fp_calls": 406,
+          "tp_calls": 54,
+          "pat_fp_rate": 0.8826086956521739,
+          "ben_fpr": 0.5988200589970502
+        },
+        "liberty": {
+          "f1": 0.07840223864888625,
+          "precision": 0.31742530579506717,
+          "recall": 0.044724462840271796,
+          "win_fdr": 0.6825746942049328,
+          "alerts": 9974,
+          "calls": 674,
+          "fp_calls": 663,
+          "tp_calls": 11,
+          "pat_fp_rate": 0.983679525222552,
+          "ben_fpr": 0.4120571783716594
+        },
+        "spirit": {
+          "f1": 0.30446326969275506,
+          "precision": 0.4046038813744434,
+          "recall": 0.2440581766583895,
+          "win_fdr": 0.5953961186255566,
+          "alerts": 11903,
+          "calls": 850,
+          "fp_calls": 836,
+          "tp_calls": 14,
+          "pat_fp_rate": 0.9835294117647059,
+          "ben_fpr": 0.4691358024691358
+        },
+        "thunderbird": {
+          "f1": 0.19386897026221236,
+          "precision": 0.23357771801201047,
+          "recall": 0.16569964978307458,
+          "win_fdr": 0.7664222819879896,
+          "alerts": 27143,
+          "calls": 902,
+          "fp_calls": 897,
+          "tp_calls": 5,
+          "pat_fp_rate": 0.9944567627494457,
+          "ben_fpr": 0.49750415973377704
+        }
+      },
+      "summary": {
+        "mean_f1": 0.20462826995202874,
+        "mean_recall": 0.19514910209969263,
+        "mean_win_fdr": 0.713073249170763,
+        "total_calls": 2886,
+        "total_fp_calls": 2802,
+        "per_system_f1": {
+          "bgl": 0.2418,
+          "liberty": 0.0784,
+          "spirit": 0.3045,
+          "thunderbird": 0.1939
+        }
+      }
+    },
+    "toto_alone_tau3": {
+      "mode": "toto_alone",
+      "tau": 3.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.23745980707395498,
+          "precision": 0.19337522911757005,
+          "recall": 0.3075801749271137,
+          "win_fdr": 0.80662477088243,
+          "alerts": 7638,
+          "calls": 388,
+          "fp_calls": 342,
+          "tp_calls": 46,
+          "pat_fp_rate": 0.8814432989690721,
+          "ben_fpr": 0.504424778761062
+        },
+        "liberty": {
+          "f1": 0.06254222811468199,
+          "precision": 0.32048602038149987,
+          "recall": 0.03465227648363446,
+          "win_fdr": 0.6795139796185001,
+          "alerts": 7654,
+          "calls": 423,
+          "fp_calls": 416,
+          "tp_calls": 7,
+          "pat_fp_rate": 0.983451536643026,
+          "ben_fpr": 0.25854568054692356
+        },
+        "spirit": {
+          "f1": 0.2552295571855474,
+          "precision": 0.3868244981986619,
+          "recall": 0.19044240612172503,
+          "win_fdr": 0.6131755018013382,
+          "alerts": 9715,
+          "calls": 612,
+          "fp_calls": 601,
+          "tp_calls": 11,
+          "pat_fp_rate": 0.9820261437908496,
+          "ben_fpr": 0.3372615039281706
+        },
+        "thunderbird": {
+          "f1": 0.14827959169877644,
+          "precision": 0.20980392156862746,
+          "recall": 0.11465683968428206,
+          "win_fdr": 0.7901960784313725,
+          "alerts": 20910,
+          "calls": 579,
+          "fp_calls": 577,
+          "tp_calls": 2,
+          "pat_fp_rate": 0.9965457685664939,
+          "ben_fpr": 0.32002218524681086
+        }
+      },
+      "summary": {
+        "mean_f1": 0.17587779601824022,
+        "mean_recall": 0.1618329243041888,
+        "mean_win_fdr": 0.7223775826834102,
+        "total_calls": 2002,
+        "total_fp_calls": 1936,
+        "per_system_f1": {
+          "bgl": 0.2375,
+          "liberty": 0.0625,
+          "spirit": 0.2552,
+          "thunderbird": 0.1483
+        }
+      }
+    },
+    "toto_alone_tau5": {
+      "mode": "toto_alone",
+      "tau": 5.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.2326403501388772,
+          "precision": 0.1952253143099308,
+          "recall": 0.28779675135360266,
+          "win_fdr": 0.8047746856900693,
+          "alerts": 7079,
+          "calls": 333,
+          "fp_calls": 292,
+          "tp_calls": 41,
+          "pat_fp_rate": 0.8768768768768769,
+          "ben_fpr": 0.4306784660766962
+        },
+        "liberty": {
+          "f1": 0.04521227715493475,
+          "precision": 0.31977715877437324,
+          "recall": 0.02432581333257992,
+          "win_fdr": 0.6802228412256267,
+          "alerts": 5385,
+          "calls": 241,
+          "fp_calls": 234,
+          "tp_calls": 7,
+          "pat_fp_rate": 0.970954356846473,
+          "ben_fpr": 0.1454319453076445
+        },
+        "spirit": {
+          "f1": 0.1920089202750418,
+          "precision": 0.3601505856107083,
+          "recall": 0.1308974813763746,
+          "win_fdr": 0.6398494143892917,
+          "alerts": 7172,
+          "calls": 367,
+          "fp_calls": 357,
+          "tp_calls": 10,
+          "pat_fp_rate": 0.9727520435967303,
+          "ben_fpr": 0.20033670033670034
+        },
+        "thunderbird": {
+          "f1": 0.07139492895831698,
+          "precision": 0.14329604537576807,
+          "recall": 0.04754064084470232,
+          "win_fdr": 0.8567039546242319,
+          "alerts": 12694,
+          "calls": 429,
+          "fp_calls": 427,
+          "tp_calls": 2,
+          "pat_fp_rate": 0.9953379953379954,
+          "ben_fpr": 0.2368275097060455
+        }
+      },
+      "summary": {
+        "mean_f1": 0.13531411913179267,
+        "mean_recall": 0.12264017172681488,
+        "mean_win_fdr": 0.7453877239823048,
+        "total_calls": 1370,
+        "total_fp_calls": 1310,
+        "per_system_f1": {
+          "bgl": 0.2326,
+          "liberty": 0.0452,
+          "spirit": 0.192,
+          "thunderbird": 0.0714
+        }
+      }
+    },
+    "toto_alone_tau8": {
+      "mode": "toto_alone",
+      "tau": 8.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.22503934254240252,
+          "precision": 0.19394213381555153,
+          "recall": 0.2680133277800916,
+          "win_fdr": 0.8060578661844484,
+          "alerts": 6636,
+          "calls": 282,
+          "fp_calls": 247,
+          "tp_calls": 35,
+          "pat_fp_rate": 0.875886524822695,
+          "ben_fpr": 0.36430678466076694
+        },
+        "liberty": {
+          "f1": 0.03558119966342108,
+          "precision": 0.3263106320431161,
+          "recall": 0.018816482786873666,
+          "win_fdr": 0.6736893679568838,
+          "alerts": 4082,
+          "calls": 147,
+          "fp_calls": 140,
+          "tp_calls": 7,
+          "pat_fp_rate": 0.9523809523809523,
+          "ben_fpr": 0.0870105655686762
+        },
+        "spirit": {
+          "f1": 0.14342977338572052,
+          "precision": 0.33071010248901905,
+          "recall": 0.09157249277859424,
+          "win_fdr": 0.669289897510981,
+          "alerts": 5464,
+          "calls": 216,
+          "fp_calls": 208,
+          "tp_calls": 8,
+          "pat_fp_rate": 0.9629629629629629,
+          "ben_fpr": 0.11672278338945005
+        },
+        "thunderbird": {
+          "f1": 0.05828182162230351,
+          "precision": 0.14903225806451612,
+          "recall": 0.036223929747530186,
+          "win_fdr": 0.8509677419354839,
+          "alerts": 9300,
+          "calls": 269,
+          "fp_calls": 267,
+          "tp_calls": 2,
+          "pat_fp_rate": 0.9925650557620818,
+          "ben_fpr": 0.1480865224625624
+        }
+      },
+      "summary": {
+        "mean_f1": 0.11558303430346191,
+        "mean_recall": 0.10365655827327243,
+        "mean_win_fdr": 0.7500012183969493,
+        "total_calls": 914,
+        "total_fp_calls": 862,
+        "per_system_f1": {
+          "bgl": 0.225,
+          "liberty": 0.0356,
+          "spirit": 0.1434,
+          "thunderbird": 0.0583
+        }
+      }
+    },
+    "toto_alone_tau13": {
+      "mode": "toto_alone",
+      "tau": 13.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.20539948923750453,
+          "precision": 0.18273287893541057,
+          "recall": 0.23448563098708872,
+          "win_fdr": 0.8172671210645894,
+          "alerts": 6162,
+          "calls": 240,
+          "fp_calls": 207,
+          "tp_calls": 33,
+          "pat_fp_rate": 0.8625,
+          "ben_fpr": 0.3053097345132743
+        },
+        "liberty": {
+          "f1": 0.027239774940489077,
+          "precision": 0.3199872894820464,
+          "recall": 0.014225373998785122,
+          "win_fdr": 0.6800127105179536,
+          "alerts": 3147,
+          "calls": 98,
+          "fp_calls": 93,
+          "tp_calls": 5,
+          "pat_fp_rate": 0.9489795918367347,
+          "ben_fpr": 0.057799875699192045
+        },
+        "spirit": {
+          "f1": 0.10883498806082696,
+          "precision": 0.3139197680038666,
+          "recall": 0.06582881467592358,
+          "win_fdr": 0.6860802319961334,
+          "alerts": 4138,
+          "calls": 150,
+          "fp_calls": 143,
+          "tp_calls": 7,
+          "pat_fp_rate": 0.9533333333333334,
+          "ben_fpr": 0.08024691358024691
+        },
+        "thunderbird": {
+          "f1": 0.03505613932452804,
+          "precision": 0.12603138650703768,
+          "recall": 0.02035962573833046,
+          "win_fdr": 0.8739686134929623,
+          "alerts": 6181,
+          "calls": 168,
+          "fp_calls": 167,
+          "tp_calls": 1,
+          "pat_fp_rate": 0.9940476190476191,
+          "ben_fpr": 0.09262340543538547
+        }
+      },
+      "summary": {
+        "mean_f1": 0.09413259789083715,
+        "mean_recall": 0.08372486135003197,
+        "mean_win_fdr": 0.7643321692679097,
+        "total_calls": 656,
+        "total_fp_calls": 610,
+        "per_system_f1": {
+          "bgl": 0.2054,
+          "liberty": 0.0272,
+          "spirit": 0.1088,
+          "thunderbird": 0.0351
+        }
+      }
+    },
+    "toto_alone_tau21": {
+      "mode": "toto_alone",
+      "tau": 21.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.18698877686893667,
+          "precision": 0.172093837535014,
+          "recall": 0.2047063723448563,
+          "win_fdr": 0.8279061624649859,
+          "alerts": 5712,
+          "calls": 207,
+          "fp_calls": 176,
+          "tp_calls": 31,
+          "pat_fp_rate": 0.8502415458937198,
+          "ben_fpr": 0.25958702064896755
+        },
+        "liberty": {
+          "f1": 0.01669064748201439,
+          "precision": 0.2785910338517841,
+          "recall": 0.008603031544448997,
+          "win_fdr": 0.7214089661482159,
+          "alerts": 2186,
+          "calls": 65,
+          "fp_calls": 61,
+          "tp_calls": 4,
+          "pat_fp_rate": 0.9384615384615385,
+          "ben_fpr": 0.03791174642635177
+        },
+        "spirit": {
+          "f1": 0.07102409902989333,
+          "precision": 0.26541994750656167,
+          "recall": 0.04099731414382,
+          "win_fdr": 0.7345800524934383,
+          "alerts": 3048,
+          "calls": 100,
+          "fp_calls": 95,
+          "tp_calls": 5,
+          "pat_fp_rate": 0.95,
+          "ben_fpr": 0.05331088664421998
+        },
+        "thunderbird": {
+          "f1": 0.014870066221999089,
+          "precision": 0.08718811326044294,
+          "recall": 0.008128168940463122,
+          "win_fdr": 0.912811886739557,
+          "alerts": 3567,
+          "calls": 121,
+          "fp_calls": 120,
+          "tp_calls": 1,
+          "pat_fp_rate": 0.9917355371900827,
+          "ben_fpr": 0.06655574043261231
+        }
+      },
+      "summary": {
+        "mean_f1": 0.07239339740071087,
+        "mean_recall": 0.06560872174339712,
+        "mean_win_fdr": 0.7991767669615493,
+        "total_calls": 493,
+        "total_fp_calls": 452,
+        "per_system_f1": {
+          "bgl": 0.187,
+          "liberty": 0.0167,
+          "spirit": 0.071,
+          "thunderbird": 0.0149
+        }
+      }
+    },
+    "toto_alone_tau34": {
+      "mode": "toto_alone",
+      "tau": 34.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.17277749874434958,
+          "precision": 0.16689307199689501,
+          "recall": 0.1790920449812578,
+          "win_fdr": 0.833106928003105,
+          "alerts": 5153,
+          "calls": 178,
+          "fp_calls": 151,
+          "tp_calls": 27,
+          "pat_fp_rate": 0.848314606741573,
+          "ben_fpr": 0.22271386430678466
+        },
+        "liberty": {
+          "f1": 0.0089086859688196,
+          "precision": 0.21466666666666667,
+          "recall": 0.004548729322352343,
+          "win_fdr": 0.7853333333333333,
+          "alerts": 1500,
+          "calls": 41,
+          "fp_calls": 37,
+          "tp_calls": 4,
+          "pat_fp_rate": 0.9024390243902439,
+          "ben_fpr": 0.022995649471721565
+        },
+        "spirit": {
+          "f1": 0.04231931849409178,
+          "precision": 0.2198952879581152,
+          "recall": 0.023412557644554806,
+          "win_fdr": 0.7801047120418848,
+          "alerts": 2101,
+          "calls": 52,
+          "fp_calls": 50,
+          "tp_calls": 2,
+          "pat_fp_rate": 0.9615384615384616,
+          "ben_fpr": 0.028058361391694726
+        },
+        "thunderbird": {
+          "f1": 0.0038924098008882675,
+          "precision": 0.042951541850220265,
+          "recall": 0.0020385761329778894,
+          "win_fdr": 0.9570484581497798,
+          "alerts": 1816,
+          "calls": 84,
+          "fp_calls": 84,
+          "tp_calls": 0,
+          "pat_fp_rate": 1.0,
+          "ben_fpr": 0.04658901830282862
+        }
+      },
+      "summary": {
+        "mean_f1": 0.05697447825203731,
+        "mean_recall": 0.05227297702028571,
+        "mean_win_fdr": 0.8388983578820257,
+        "total_calls": 355,
+        "total_fp_calls": 322,
+        "per_system_f1": {
+          "bgl": 0.1728,
+          "liberty": 0.0089,
+          "spirit": 0.0423,
+          "thunderbird": 0.0039
+        }
+      }
+    },
+    "toto_alone_tau55": {
+      "mode": "toto_alone",
+      "tau": 55.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.15863066538090648,
+          "precision": 0.18832283915283343,
+          "recall": 0.13702623906705538,
+          "win_fdr": 0.8116771608471666,
+          "alerts": 3494,
+          "calls": 128,
+          "fp_calls": 104,
+          "tp_calls": 24,
+          "pat_fp_rate": 0.8125,
+          "ben_fpr": 0.15339233038348082
+        },
+        "liberty": {
+          "f1": 0.0031047214141866186,
+          "precision": 0.15524475524475526,
+          "recall": 0.0015680402322394722,
+          "win_fdr": 0.8447552447552448,
+          "alerts": 715,
+          "calls": 15,
+          "fp_calls": 14,
+          "tp_calls": 1,
+          "pat_fp_rate": 0.9333333333333333,
+          "ben_fpr": 0.00870105655686762
+        },
+        "spirit": {
+          "f1": 0.023576768257619323,
+          "precision": 0.21674008810572687,
+          "recall": 0.012466426797749963,
+          "win_fdr": 0.7832599118942731,
+          "alerts": 1135,
+          "calls": 27,
+          "fp_calls": 26,
+          "tp_calls": 1,
+          "pat_fp_rate": 0.9629629629629629,
+          "ben_fpr": 0.014590347923681257
+        },
+        "thunderbird": {
+          "f1": 0.0013281569268492031,
+          "precision": 0.029213483146067417,
+          "recall": 0.0006795253776592965,
+          "win_fdr": 0.9707865168539326,
+          "alerts": 890,
+          "calls": 54,
+          "fp_calls": 54,
+          "tp_calls": 0,
+          "pat_fp_rate": 1.0,
+          "ben_fpr": 0.029950083194675542
+        }
+      },
+      "summary": {
+        "mean_f1": 0.0466600779948904,
+        "mean_recall": 0.03793505786867603,
+        "mean_win_fdr": 0.8526197085876542,
+        "total_calls": 224,
+        "total_fp_calls": 198,
+        "per_system_f1": {
+          "bgl": 0.1586,
+          "liberty": 0.0031,
+          "spirit": 0.0236,
+          "thunderbird": 0.0013
+        }
+      }
+    },
+    "toto_alone_tau100": {
+      "mode": "toto_alone",
+      "tau": 100.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.056004123002920465,
+          "precision": 0.15996074582924436,
+          "recall": 0.033944189920866306,
+          "win_fdr": 0.8400392541707556,
+          "alerts": 1019,
+          "calls": 77,
+          "fp_calls": 61,
+          "tp_calls": 16,
+          "pat_fp_rate": 0.7922077922077922,
+          "ben_fpr": 0.08997050147492626
+        },
+        "liberty": {
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "win_fdr": 1.0,
+          "alerts": 9,
+          "calls": 2,
+          "fp_calls": 2,
+          "tp_calls": 0,
+          "pat_fp_rate": 1.0,
+          "ben_fpr": 0.001243008079552517
+        },
+        "spirit": {
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "win_fdr": 1.0,
+          "alerts": 20,
+          "calls": 4,
+          "fp_calls": 4,
+          "tp_calls": 0,
+          "pat_fp_rate": 1.0,
+          "ben_fpr": 0.002244668911335578
+        },
+        "thunderbird": {
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "win_fdr": 1.0,
+          "alerts": 92,
+          "calls": 16,
+          "fp_calls": 16,
+          "tp_calls": 0,
+          "pat_fp_rate": 1.0,
+          "ben_fpr": 0.00887409872434831
+        }
+      },
+      "summary": {
+        "mean_f1": 0.014001030750730116,
+        "mean_recall": 0.008486047480216577,
+        "mean_win_fdr": 0.9600098135426889,
+        "total_calls": 99,
+        "total_fp_calls": 83,
+        "per_system_f1": {
+          "bgl": 0.056,
+          "liberty": 0.0,
+          "spirit": 0.0,
+          "thunderbird": 0.0
+        }
+      }
+    },
+    "toto_cache_tau0": {
+      "mode": "toto_cache",
+      "tau": 0.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.9659891326222579,
+          "precision": 0.9345794392523364,
+          "recall": 0.9995835068721366,
+          "win_fdr": 0.06542056074766354,
+          "alerts": 5136,
+          "calls": 441,
+          "fp_calls": 387,
+          "tp_calls": 54,
+          "pat_fp_rate": 0.8775510204081632,
+          "ben_fpr": 0.5707964601769911
+        },
+        "liberty": {
+          "f1": 0.9928670122109456,
+          "precision": 0.9859586560427926,
+          "recall": 0.9998728616027914,
+          "win_fdr": 0.014041343957207332,
+          "alerts": 71788,
+          "calls": 1041,
+          "fp_calls": 1026,
+          "tp_calls": 15,
+          "pat_fp_rate": 0.9855907780979827,
+          "ben_fpr": 0.6376631448104413
+        },
+        "spirit": {
+          "f1": 0.9784151242991119,
+          "precision": 0.9584406746706848,
+          "recall": 0.9992398520245275,
+          "win_fdr": 0.041559325329315125,
+          "alerts": 20573,
+          "calls": 883,
+          "fp_calls": 867,
+          "tp_calls": 16,
+          "pat_fp_rate": 0.9818799546998868,
+          "ben_fpr": 0.48653198653198654
+        },
+        "thunderbird": {
+          "f1": 0.9827400215749731,
+          "precision": 0.9660657476139979,
+          "recall": 1.0,
+          "win_fdr": 0.033934252386002124,
+          "alerts": 39606,
+          "calls": 1355,
+          "fp_calls": 1347,
+          "tp_calls": 8,
+          "pat_fp_rate": 0.9940959409594096,
+          "ben_fpr": 0.7470881863560732
+        }
+      },
+      "summary": {
+        "mean_f1": 0.9800028226768221,
+        "mean_recall": 0.9996740551248638,
+        "mean_win_fdr": 0.038738870605047035,
+        "total_calls": 3720,
+        "total_fp_calls": 3627,
+        "per_system_f1": {
+          "bgl": 0.966,
+          "liberty": 0.9929,
+          "spirit": 0.9784,
+          "thunderbird": 0.9827
+        }
+      }
+    },
+    "toto_cache_tau0.5": {
+      "mode": "toto_cache",
+      "tau": 0.5,
+      "per_target": {
+        "bgl": {
+          "f1": 0.966086343966992,
+          "precision": 0.934761441090555,
+          "recall": 0.9995835068721366,
+          "win_fdr": 0.06523855890944498,
+          "alerts": 5135,
+          "calls": 440,
+          "fp_calls": 386,
+          "tp_calls": 54,
+          "pat_fp_rate": 0.8772727272727273,
+          "ben_fpr": 0.5693215339233039
+        },
+        "liberty": {
+          "f1": 0.9926407138998603,
+          "precision": 0.9859794848924072,
+          "recall": 0.9993925609911144,
+          "win_fdr": 0.014020515107592819,
+          "alerts": 71752,
+          "calls": 1039,
+          "fp_calls": 1024,
+          "tp_calls": 15,
+          "pat_fp_rate": 0.9855630413859481,
+          "ben_fpr": 0.6364201367308887
+        },
+        "spirit": {
+          "f1": 0.9784393995782161,
+          "precision": 0.95848726424266,
+          "recall": 0.9992398520245275,
+          "win_fdr": 0.041512735757340075,
+          "alerts": 20572,
+          "calls": 882,
+          "fp_calls": 866,
+          "tp_calls": 16,
+          "pat_fp_rate": 0.981859410430839,
+          "ben_fpr": 0.48597081930415265
+        },
+        "thunderbird": {
+          "f1": 0.9828031285719789,
+          "precision": 0.9661877225322593,
+          "recall": 1.0,
+          "win_fdr": 0.033812277467740716,
+          "alerts": 39601,
+          "calls": 1350,
+          "fp_calls": 1342,
+          "tp_calls": 8,
+          "pat_fp_rate": 0.9940740740740741,
+          "ben_fpr": 0.7443150305047144
+        }
+      },
+      "summary": {
+        "mean_f1": 0.9799923965042618,
+        "mean_recall": 0.9995539799719446,
+        "mean_win_fdr": 0.038646021810529646,
+        "total_calls": 3711,
+        "total_fp_calls": 3618,
+        "per_system_f1": {
+          "bgl": 0.9661,
+          "liberty": 0.9926,
+          "spirit": 0.9784,
+          "thunderbird": 0.9828
+        }
+      }
+    },
+    "toto_cache_tau1": {
+      "mode": "toto_cache",
+      "tau": 1.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.9668552950687146,
+          "precision": 0.939144091087554,
+          "recall": 0.9962515618492295,
+          "win_fdr": 0.060855908912446015,
+          "alerts": 5094,
+          "calls": 405,
+          "fp_calls": 352,
+          "tp_calls": 53,
+          "pat_fp_rate": 0.8691358024691358,
+          "ben_fpr": 0.5191740412979351
+        },
+        "liberty": {
+          "f1": 0.992853532517129,
+          "precision": 0.9868264977183606,
+          "recall": 0.9989546398451736,
+          "win_fdr": 0.01317350228163943,
+          "alerts": 71659,
+          "calls": 975,
+          "fp_calls": 962,
+          "tp_calls": 13,
+          "pat_fp_rate": 0.9866666666666667,
+          "ben_fpr": 0.5978868862647607
+        },
+        "spirit": {
+          "f1": 0.9775588396278051,
+          "precision": 0.9601681247250867,
+          "recall": 0.9955911417422592,
+          "win_fdr": 0.03983187527491325,
+          "alerts": 20461,
+          "calls": 848,
+          "fp_calls": 832,
+          "tp_calls": 16,
+          "pat_fp_rate": 0.9811320754716981,
+          "ben_fpr": 0.4668911335578002
+        },
+        "thunderbird": {
+          "f1": 0.9836234156875852,
+          "precision": 0.967823535363756,
+          "recall": 0.9999477288171031,
+          "win_fdr": 0.03217646463624405,
+          "alerts": 39532,
+          "calls": 1283,
+          "fp_calls": 1275,
+          "tp_calls": 8,
+          "pat_fp_rate": 0.9937646141855028,
+          "ben_fpr": 0.7071547420965059
+        }
+      },
+      "summary": {
+        "mean_f1": 0.9802227707253084,
+        "mean_recall": 0.9976862680634413,
+        "mean_win_fdr": 0.03650943777631069,
+        "total_calls": 3511,
+        "total_fp_calls": 3421,
+        "per_system_f1": {
+          "bgl": 0.9669,
+          "liberty": 0.9929,
+          "spirit": 0.9776,
+          "thunderbird": 0.9836
+        }
+      }
+    },
+    "toto_cache_tau2": {
+      "mode": "toto_cache",
+      "tau": 2.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.9612100010289124,
+          "precision": 0.9499694935936547,
+          "recall": 0.9727197001249479,
+          "win_fdr": 0.050030506406345335,
+          "alerts": 4917,
+          "calls": 322,
+          "fp_calls": 285,
+          "tp_calls": 37,
+          "pat_fp_rate": 0.8850931677018633,
+          "ben_fpr": 0.42035398230088494
+        },
+        "liberty": {
+          "f1": 0.9959254455222197,
+          "precision": 0.9939775141767627,
+          "recall": 0.9978810267131899,
+          "win_fdr": 0.006022485823237227,
+          "alerts": 71067,
+          "calls": 447,
+          "fp_calls": 439,
+          "tp_calls": 8,
+          "pat_fp_rate": 0.9821029082774049,
+          "ben_fpr": 0.2728402734617775
+        },
+        "spirit": {
+          "f1": 0.9839432224291538,
+          "precision": 0.9773511324433778,
+          "recall": 0.9906248416358384,
+          "win_fdr": 0.022648867556622168,
+          "alerts": 20001,
+          "calls": 487,
+          "fp_calls": 476,
+          "tp_calls": 11,
+          "pat_fp_rate": 0.9774127310061602,
+          "ben_fpr": 0.2671156004489338
+        },
+        "thunderbird": {
+          "f1": 0.9900569653029518,
+          "precision": 0.980963620503874,
+          "recall": 0.9993204746223407,
+          "win_fdr": 0.01903637949612602,
+          "alerts": 38978,
+          "calls": 750,
+          "fp_calls": 747,
+          "tp_calls": 3,
+          "pat_fp_rate": 0.996,
+          "ben_fpr": 0.41430948419301167
+        }
+      },
+      "summary": {
+        "mean_f1": 0.9827839085708094,
+        "mean_recall": 0.9901365107740792,
+        "mean_win_fdr": 0.024434559820582687,
+        "total_calls": 2006,
+        "total_fp_calls": 1947,
+        "per_system_f1": {
+          "bgl": 0.9612,
+          "liberty": 0.9959,
+          "spirit": 0.9839,
+          "thunderbird": 0.9901
+        }
+      }
+    },
+    "toto_cache_tau3": {
+      "mode": "toto_cache",
+      "tau": 3.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.95315427857589,
+          "precision": 0.9529558701082431,
+          "recall": 0.9533527696793003,
+          "win_fdr": 0.04704412989175687,
+          "alerts": 4804,
+          "calls": 286,
+          "fp_calls": 252,
+          "tp_calls": 34,
+          "pat_fp_rate": 0.8811188811188811,
+          "ben_fpr": 0.37168141592920356
+        },
+        "liberty": {
+          "f1": 0.9950860819457702,
+          "precision": 0.9960931970670668,
+          "recall": 0.9940810012855105,
+          "win_fdr": 0.003906802932933216,
+          "alerts": 70646,
+          "calls": 289,
+          "fp_calls": 284,
+          "tp_calls": 5,
+          "pat_fp_rate": 0.9826989619377162,
+          "ben_fpr": 0.17650714729645742
+        },
+        "spirit": {
+          "f1": 0.9863359684792767,
+          "precision": 0.9831822759315206,
+          "recall": 0.9895099579384787,
+          "win_fdr": 0.016817724068479357,
+          "alerts": 19860,
+          "calls": 360,
+          "fp_calls": 353,
+          "tp_calls": 7,
+          "pat_fp_rate": 0.9805555555555555,
+          "ben_fpr": 0.19809203142536475
+        },
+        "thunderbird": {
+          "f1": 0.9931161679135495,
+          "precision": 0.9871159308029951,
+          "recall": 0.9991897966650986,
+          "win_fdr": 0.012884069197004905,
+          "alerts": 38730,
+          "calls": 506,
+          "fp_calls": 504,
+          "tp_calls": 2,
+          "pat_fp_rate": 0.9960474308300395,
+          "ben_fpr": 0.2795341098169717
+        }
+      },
+      "summary": {
+        "mean_f1": 0.9819231242286216,
+        "mean_recall": 0.9840333813920971,
+        "mean_win_fdr": 0.020163181522543587,
+        "total_calls": 1441,
+        "total_fp_calls": 1393,
+        "per_system_f1": {
+          "bgl": 0.9532,
+          "liberty": 0.9951,
+          "spirit": 0.9863,
+          "thunderbird": 0.9931
+        }
+      }
+    },
+    "toto_cache_tau5": {
+      "mode": "toto_cache",
+      "tau": 5.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.9531968240702047,
+          "precision": 0.9563941299790356,
+          "recall": 0.9500208246563931,
+          "win_fdr": 0.04360587002096436,
+          "alerts": 4770,
+          "calls": 261,
+          "fp_calls": 230,
+          "tp_calls": 31,
+          "pat_fp_rate": 0.8812260536398467,
+          "ben_fpr": 0.3392330383480826
+        },
+        "liberty": {
+          "f1": 0.9957896077612743,
+          "precision": 0.9976321460980037,
+          "recall": 0.9939538628883019,
+          "win_fdr": 0.0023678539019963704,
+          "alerts": 70528,
+          "calls": 177,
+          "fp_calls": 172,
+          "tp_calls": 5,
+          "pat_fp_rate": 0.9717514124293786,
+          "ben_fpr": 0.10689869484151647
+        },
+        "spirit": {
+          "f1": 0.989100679306499,
+          "precision": 0.989451797758507,
+          "recall": 0.9887498099630061,
+          "win_fdr": 0.010548202241492976,
+          "alerts": 19719,
+          "calls": 224,
+          "fp_calls": 218,
+          "tp_calls": 6,
+          "pat_fp_rate": 0.9732142857142857,
+          "ben_fpr": 0.122334455667789
+        },
+        "thunderbird": {
+          "f1": 0.9947698472587234,
+          "precision": 0.9904145077720208,
+          "recall": 0.9991636610736501,
+          "win_fdr": 0.009585492227979275,
+          "alerts": 38600,
+          "calls": 377,
+          "fp_calls": 375,
+          "tp_calls": 2,
+          "pat_fp_rate": 0.9946949602122016,
+          "ben_fpr": 0.2079866888519135
+        }
+      },
+      "summary": {
+        "mean_f1": 0.9832142395991754,
+        "mean_recall": 0.9829720396453379,
+        "mean_win_fdr": 0.016526854598108244,
+        "total_calls": 1039,
+        "total_fp_calls": 995,
+        "per_system_f1": {
+          "bgl": 0.9532,
+          "liberty": 0.9958,
+          "spirit": 0.9891,
+          "thunderbird": 0.9948
+        }
+      }
+    },
+    "toto_cache_tau8": {
+      "mode": "toto_cache",
+      "tau": 8.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.9254758576190988,
+          "precision": 0.9568601289748722,
+          "recall": 0.8960849645980842,
+          "win_fdr": 0.04313987102512786,
+          "alerts": 4497,
+          "calls": 241,
+          "fp_calls": 211,
+          "tp_calls": 30,
+          "pat_fp_rate": 0.8755186721991701,
+          "ben_fpr": 0.3112094395280236
+        },
+        "liberty": {
+          "f1": 0.9961841518410228,
+          "precision": 0.9984814940962761,
+          "recall": 0.993897356933987,
+          "win_fdr": 0.0015185059037238875,
+          "alerts": 70464,
+          "calls": 120,
+          "fp_calls": 115,
+          "tp_calls": 5,
+          "pat_fp_rate": 0.9583333333333334,
+          "ben_fpr": 0.07147296457426973
+        },
+        "spirit": {
+          "f1": 0.9824615305835062,
+          "precision": 0.9928586214034362,
+          "recall": 0.9722799371611007,
+          "win_fdr": 0.0071413785965638585,
+          "alerts": 19324,
+          "calls": 155,
+          "fp_calls": 150,
+          "tp_calls": 5,
+          "pat_fp_rate": 0.967741935483871,
+          "ben_fpr": 0.08417508417508418
+        },
+        "thunderbird": {
+          "f1": 0.9931618791103906,
+          "precision": 0.9936945658146046,
+          "recall": 0.9926297632115415,
+          "win_fdr": 0.006305434185395463,
+          "alerts": 38221,
+          "calls": 246,
+          "fp_calls": 244,
+          "tp_calls": 2,
+          "pat_fp_rate": 0.991869918699187,
+          "ben_fpr": 0.1353300055463117
+        }
+      },
+      "summary": {
+        "mean_f1": 0.9743208547885046,
+        "mean_recall": 0.9637230054761783,
+        "mean_win_fdr": 0.014526297427702768,
+        "total_calls": 762,
+        "total_fp_calls": 720,
+        "per_system_f1": {
+          "bgl": 0.9255,
+          "liberty": 0.9962,
+          "spirit": 0.9825,
+          "thunderbird": 0.9932
+        }
+      }
+    },
+    "toto_cache_tau13": {
+      "mode": "toto_cache",
+      "tau": 13.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.927461139896373,
+          "precision": 0.9627969520394442,
+          "recall": 0.8946272386505623,
+          "win_fdr": 0.037203047960555805,
+          "alerts": 4462,
+          "calls": 212,
+          "fp_calls": 183,
+          "tp_calls": 29,
+          "pat_fp_rate": 0.8632075471698113,
+          "ben_fpr": 0.26991150442477874
+        },
+        "liberty": {
+          "f1": 0.9936449553726755,
+          "precision": 0.9989292444749015,
+          "recall": 0.9884162793654382,
+          "win_fdr": 0.0010707555250985094,
+          "alerts": 70044,
+          "calls": 85,
+          "fp_calls": 81,
+          "tp_calls": 4,
+          "pat_fp_rate": 0.9529411764705882,
+          "ben_fpr": 0.05034182722187694
+        },
+        "spirit": {
+          "f1": 0.9834367468334957,
+          "precision": 0.9952773885515594,
+          "recall": 0.9718745249075154,
+          "win_fdr": 0.004722611448440501,
+          "alerts": 19269,
+          "calls": 105,
+          "fp_calls": 100,
+          "tp_calls": 5,
+          "pat_fp_rate": 0.9523809523809523,
+          "ben_fpr": 0.05611672278338945
+        },
+        "thunderbird": {
+          "f1": 0.9851412571156868,
+          "precision": 0.9958078555979814,
+          "recall": 0.9747007474779155,
+          "win_fdr": 0.004192144402018638,
+          "alerts": 37451,
+          "calls": 161,
+          "fp_calls": 160,
+          "tp_calls": 1,
+          "pat_fp_rate": 0.9937888198757764,
+          "ben_fpr": 0.08874098724348309
+        }
+      },
+      "summary": {
+        "mean_f1": 0.9724210248045577,
+        "mean_recall": 0.9574046976003578,
+        "mean_win_fdr": 0.011797139834028364,
+        "total_calls": 563,
+        "total_fp_calls": 524,
+        "per_system_f1": {
+          "bgl": 0.9275,
+          "liberty": 0.9936,
+          "spirit": 0.9834,
+          "thunderbird": 0.9851
+        }
+      }
+    },
+    "toto_cache_tau21": {
+      "mode": "toto_cache",
+      "tau": 21.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.9276273022751895,
+          "precision": 0.9668021680216802,
+          "recall": 0.8915035401915868,
+          "win_fdr": 0.03319783197831978,
+          "alerts": 4428,
+          "calls": 190,
+          "fp_calls": 161,
+          "tp_calls": 29,
+          "pat_fp_rate": 0.8473684210526315,
+          "ben_fpr": 0.2374631268436578
+        },
+        "liberty": {
+          "f1": 0.9936570848160696,
+          "precision": 0.9992714077545073,
+          "recall": 0.988105496616706,
+          "win_fdr": 0.0007285922454927284,
+          "alerts": 69998,
+          "calls": 57,
+          "fp_calls": 54,
+          "tp_calls": 3,
+          "pat_fp_rate": 0.9473684210526315,
+          "ben_fpr": 0.03356121814791796
+        },
+        "spirit": {
+          "f1": 0.9806142676930206,
+          "precision": 0.9965986394557823,
+          "recall": 0.9651345461916586,
+          "win_fdr": 0.003401360544217687,
+          "alerts": 19110,
+          "calls": 75,
+          "fp_calls": 71,
+          "tp_calls": 4,
+          "pat_fp_rate": 0.9466666666666667,
+          "ben_fpr": 0.03984287317620651
+        },
+        "thunderbird": {
+          "f1": 0.022366522366522368,
+          "precision": 0.7948717948717948,
+          "recall": 0.011342846688620564,
+          "win_fdr": 0.20512820512820512,
+          "alerts": 546,
+          "calls": 120,
+          "fp_calls": 119,
+          "tp_calls": 1,
+          "pat_fp_rate": 0.9916666666666667,
+          "ben_fpr": 0.06600110926234054
+        }
+      },
+      "summary": {
+        "mean_f1": 0.7310662942877005,
+        "mean_recall": 0.7140216074221429,
+        "mean_win_fdr": 0.06061399747405883,
+        "total_calls": 442,
+        "total_fp_calls": 405,
+        "per_system_f1": {
+          "bgl": 0.9276,
+          "liberty": 0.9937,
+          "spirit": 0.9806,
+          "thunderbird": 0.0224
+        }
+      }
+    },
+    "toto_cache_tau34": {
+      "mode": "toto_cache",
+      "tau": 34.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.9260548064375815,
+          "precision": 0.9690487027765134,
+          "recall": 0.8867138692211578,
+          "win_fdr": 0.030951297223486572,
+          "alerts": 4394,
+          "calls": 167,
+          "fp_calls": 142,
+          "tp_calls": 25,
+          "pat_fp_rate": 0.8502994011976048,
+          "ben_fpr": 0.20943952802359883
+        },
+        "liberty": {
+          "f1": 0.993734282426154,
+          "precision": 0.9994998356602883,
+          "recall": 0.9880348641738124,
+          "win_fdr": 0.0005001643397116195,
+          "alerts": 69977,
+          "calls": 37,
+          "fp_calls": 34,
+          "tp_calls": 3,
+          "pat_fp_rate": 0.918918918918919,
+          "ben_fpr": 0.02113113735239279
+        },
+        "spirit": {
+          "f1": 0.00816326530612245,
+          "precision": 0.7232142857142857,
+          "recall": 0.004104799067551817,
+          "win_fdr": 0.2767857142857143,
+          "alerts": 112,
+          "calls": 50,
+          "fp_calls": 48,
+          "tp_calls": 2,
+          "pat_fp_rate": 0.96,
+          "ben_fpr": 0.026936026936026935
+        },
+        "thunderbird": {
+          "f1": 5.215803885773895e-05,
+          "precision": 0.012048192771084338,
+          "recall": 2.613559144843448e-05,
+          "win_fdr": 0.9879518072289156,
+          "alerts": 83,
+          "calls": 83,
+          "fp_calls": 83,
+          "tp_calls": 0,
+          "pat_fp_rate": 1.0,
+          "ben_fpr": 0.04603438713255685
+        }
+      },
+      "summary": {
+        "mean_f1": 0.482001128052179,
+        "mean_recall": 0.4697199170134926,
+        "mean_win_fdr": 0.32404724576945704,
+        "total_calls": 337,
+        "total_fp_calls": 307,
+        "per_system_f1": {
+          "bgl": 0.9261,
+          "liberty": 0.9937,
+          "spirit": 0.0082,
+          "thunderbird": 0.0001
+        }
+      }
+    },
+    "toto_cache_tau55": {
+      "mode": "toto_cache",
+      "tau": 55.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.9117744978359783,
+          "precision": 0.9760038013779996,
+          "recall": 0.8554768846314036,
+          "win_fdr": 0.023996198622000475,
+          "alerts": 4209,
+          "calls": 127,
+          "fp_calls": 104,
+          "tp_calls": 23,
+          "pat_fp_rate": 0.8188976377952756,
+          "ben_fpr": 0.15339233038348082
+        },
+        "liberty": {
+          "f1": 0.6365483308780342,
+          "precision": 0.999606870690698,
+          "recall": 0.46695107997005186,
+          "win_fdr": 0.00039312930930204425,
+          "alerts": 33068,
+          "calls": 15,
+          "fp_calls": 14,
+          "tp_calls": 1,
+          "pat_fp_rate": 0.9333333333333333,
+          "ben_fpr": 0.00870105655686762
+        },
+        "spirit": {
+          "f1": 0.00222570691486671,
+          "precision": 0.6111111111111112,
+          "recall": 0.0011148836973597527,
+          "win_fdr": 0.3888888888888889,
+          "alerts": 36,
+          "calls": 27,
+          "fp_calls": 26,
+          "tp_calls": 1,
+          "pat_fp_rate": 0.9629629629629629,
+          "ben_fpr": 0.014590347923681257
+        },
+        "thunderbird": {
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "win_fdr": 1.0,
+          "alerts": 54,
+          "calls": 54,
+          "fp_calls": 54,
+          "tp_calls": 0,
+          "pat_fp_rate": 1.0,
+          "ben_fpr": 0.029950083194675542
+        }
+      },
+      "summary": {
+        "mean_f1": 0.3876371339072198,
+        "mean_recall": 0.3308857120747038,
+        "mean_win_fdr": 0.35331955420504785,
+        "total_calls": 223,
+        "total_fp_calls": 198,
+        "per_system_f1": {
+          "bgl": 0.9118,
+          "liberty": 0.6365,
+          "spirit": 0.0022,
+          "thunderbird": 0.0
+        }
+      }
+    },
+    "toto_cache_tau100": {
+      "mode": "toto_cache",
+      "tau": 100.0,
+      "per_target": {
+        "bgl": {
+          "f1": 0.8083282302510717,
+          "precision": 0.9812667261373773,
+          "recall": 0.6872136609745939,
+          "win_fdr": 0.01873327386262266,
+          "alerts": 3363,
+          "calls": 77,
+          "fp_calls": 61,
+          "tp_calls": 16,
+          "pat_fp_rate": 0.7922077922077922,
+          "ben_fpr": 0.08997050147492626
+        },
+        "liberty": {
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "win_fdr": 1.0,
+          "alerts": 2,
+          "calls": 2,
+          "fp_calls": 2,
+          "tp_calls": 0,
+          "pat_fp_rate": 1.0,
+          "ben_fpr": 0.001243008079552517
+        },
+        "spirit": {
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "win_fdr": 1.0,
+          "alerts": 4,
+          "calls": 4,
+          "fp_calls": 4,
+          "tp_calls": 0,
+          "pat_fp_rate": 1.0,
+          "ben_fpr": 0.002244668911335578
+        },
+        "thunderbird": {
+          "f1": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "win_fdr": 1.0,
+          "alerts": 16,
+          "calls": 16,
+          "fp_calls": 16,
+          "tp_calls": 0,
+          "pat_fp_rate": 1.0,
+          "ben_fpr": 0.00887409872434831
+        }
+      },
+      "summary": {
+        "mean_f1": 0.20208205756276792,
+        "mean_recall": 0.17180341524364848,
+        "mean_win_fdr": 0.7546833184656556,
+        "total_calls": 99,
+        "total_fp_calls": 83,
+        "per_system_f1": {
+          "bgl": 0.8083,
+          "liberty": 0.0,
+          "spirit": 0.0,
+          "thunderbird": 0.0
+        }
+      }
+    }
+  }
+}

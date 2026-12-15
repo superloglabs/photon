@@ -1,0 +1,23 @@
+{
+  "model": "EWMA alpha=0.05",
+  "context": null,
+  "horizon": 1,
+  "timing": {
+    "bgl": {
+      "n_windows": 47479,
+      "wall_seconds": 0.5087800025939941
+    },
+    "liberty": {
+      "n_windows": 100000,
+      "wall_seconds": 1.5289332866668701
+    },
+    "spirit": {
+      "n_windows": 50000,
+      "wall_seconds": 1.032343864440918
+    },
+    "thunderbird": {
+      "n_windows": 100000,
+      "wall_seconds": 2.5036468505859375
+    }
+  }
+}
