@@ -16,3 +16,4 @@ paper/*.out
 paper/*.bbl
 paper/*.blg
 .DS_Store
+!benchmarks/competitors/results/**/*_results.json
