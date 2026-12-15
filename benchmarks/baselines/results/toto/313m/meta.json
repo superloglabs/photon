@@ -1,0 +1,41 @@
+{
+  "model": "313m",
+  "context": 1024,
+  "horizon": 32,
+  "batch": 512,
+  "device": "mps",
+  "timing": {
+    "bgl": {
+      "n_windows": 47479,
+      "n_forecast_calls": 1483,
+      "n_series_forecast": 17826,
+      "model_seconds": 87.97374391555786,
+      "wall_seconds": 88.95691800117493,
+      "ms_per_100_lines": 1.8528979952306885
+    },
+    "liberty": {
+      "n_windows": 100000,
+      "n_forecast_calls": 3124,
+      "n_series_forecast": 106660,
+      "model_seconds": 350.03211545944214,
+      "wall_seconds": 352.41903710365295,
+      "ms_per_100_lines": 3.5003211545944213
+    },
+    "spirit": {
+      "n_windows": 50000,
+      "n_forecast_calls": 1562,
+      "n_series_forecast": 104365,
+      "model_seconds": 435.5916895866394,
+      "wall_seconds": 437.8931939601898,
+      "ms_per_100_lines": 8.711833791732788
+    },
+    "thunderbird": {
+      "n_windows": 100000,
+      "n_forecast_calls": 3127,
+      "n_series_forecast": 492987,
+      "model_seconds": 1984.0763792991638,
+      "wall_seconds": 1992.9278447628021,
+      "ms_per_100_lines": 19.840763792991638
+    }
+  }
+}

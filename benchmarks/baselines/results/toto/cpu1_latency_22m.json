@@ -1,0 +1,22 @@
+{
+  "bgl": {
+    "series": 12,
+    "ms_per_call": 38.2,
+    "ms_per_100_lines": 1.19
+  },
+  "liberty": {
+    "series": 34,
+    "ms_per_call": 106.0,
+    "ms_per_100_lines": 3.31
+  },
+  "spirit": {
+    "series": 67,
+    "ms_per_call": 207.4,
+    "ms_per_100_lines": 6.48
+  },
+  "thunderbird": {
+    "series": 158,
+    "ms_per_call": 517.8,
+    "ms_per_100_lines": 16.18
+  }
+}

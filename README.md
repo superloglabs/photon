@@ -81,6 +81,10 @@ Caveats, all covered in the paper and model card:
 [`reproduction/`](reproduction/README.md) rebuilds the evaluation from public data and the released weights:
 `verify_loo.py` (leave-one-out results), `verify_rcaeval.py` (RCAEval results), `benchmark.py` (speed).
 
+## Comparison with other models
+
+[`benchmarks/baselines/`](benchmarks/baselines/README.md) runs Claude Opus, Grafana O11y-1 Flash, its base model Qwen3.8-27B, and Datadog Toto 2.0 on the same stream and investigator loop, with scripts, per-template scores and results. Each of those settings is a single run.
+
 ## License
 
 Code and weights: Apache-2.0 ([`LICENSE`](LICENSE)). Third-party notices: [`NOTICE`](NOTICE).
